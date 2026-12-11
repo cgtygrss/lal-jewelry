@@ -1,12 +1,8 @@
-<img src="docs/portfolio-cover.webp" alt="Concept illustration for Lâl Jewelry" width="180" align="right" />
-
 # Lâl Jewelry
 
 A jewelry shopping experience that connects product discovery, customer accounts, checkout and order tracking.
 
 **React · TypeScript · Vite · Express · MongoDB**
-
-<br clear="all" />
 
 ## Experience
 
